@@ -75,7 +75,7 @@ function render() {
     btn.className = "alias";
     btn.style.setProperty("--tint", alias.tint || "#e8e9ff");
     btn.style.setProperty("--tint-ink", alias.ink || "#1e2a4a");
-    btn.setAttribute("aria-label", `Copiar alias ${alias.value}`);
+    btn.setAttribute("aria-label", `Copiar CVU de ${alias.label}`);
     btn.innerHTML = `
       <span class="alias__logo">${LOGOS[alias.brand] || LOGOS.generic}</span>
       <span class="alias__info">
@@ -135,10 +135,14 @@ async function copyAlias(value, button) {
     return;
   }
 
+  try {
+    if (navigator.vibrate) navigator.vibrate([40, 30, 40]);
+  } catch (_) { /* algunos navegadores bloquean la vibración */ }
+
   const iconSlot = button.querySelector("[data-copy]");
   iconSlot.innerHTML = ICONS.check;
   button.classList.add("is-copied");
-  showToast(`Alias copiado: ${value}`);
+  showToast(`CVU copiado: ${value}`);
   setTimeout(() => {
     iconSlot.innerHTML = ICONS.copy;
     button.classList.remove("is-copied");
