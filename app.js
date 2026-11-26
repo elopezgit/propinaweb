@@ -8,18 +8,11 @@ const SITE = {
   thanks: "¡Gracias por acompañarnos!",
   aliases: [
     {
-      label: "Mercado Pago · equipo",
-      value: "restaurante.atahualpa.mp",
-      brand: "mp",
-      tint: "#e8e9ff",
-      ink: "#1e2a4a"
-    },
-    {
-      label: "Nequi · equipo",
-      value: "restaurante.atahualpa.nx",
-      brand: "nequi",
-      tint: "#fff0e2",
-      ink: "#3a2114"
+      label: "Astropay · equipo",
+      value: "0000177500098549125207",
+      brand: "astropay",
+      tint: "#e6f7ef",
+      ink: "#0b3d2e"
     }
   ]
 };
@@ -37,6 +30,14 @@ const LOGOS = {
         <stop offset="0" stop-color="#F26A21"/><stop offset="1" stop-color="#9B2D9E"/>
       </linearGradient></defs>
       <path d="M10 36V12h5.6l16.8 15.4V12H38v24h-5.5L15.7 20.8V36H10Z" fill="url(#nq)"/>
+    </svg>`,
+  astropay: `
+    <svg viewBox="0 0 48 48" role="img" aria-label="Astropay">
+      <defs><linearGradient id="ap" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#00C853"/><stop offset="1" stop-color="#00BFA5"/>
+      </linearGradient></defs>
+      <circle cx="24" cy="24" r="22" fill="url(#ap)"/>
+      <text x="24" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="-0.5" fill="#fff">AP</text>
     </svg>`,
   generic: `
     <svg viewBox="0 0 48 48" role="img" aria-label="Transferencia">

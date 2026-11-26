@@ -24,14 +24,13 @@ const SITE = {
   reviewHint: "Hostería Atahualpa Yupanqui · Tafí Viejo",
   thanks: "¡Gracias por acompañarnos!",
   aliases: [
-    { label: "Mercado Pago · equipo", value: "restaurante.atahualpa.mp", brand: "mp", tint: "#e8e9ff", ink: "#1e2a4a" },
-    { label: "Nequi · equipo", value: "restaurante.atahualpa.nx", brand: "nequi", tint: "#fff0e2", ink: "#3a2114" }
+    { label: "Astropay · equipo", value: "0000177500098549125207", brand: "astropay", tint: "#e6f7ef", ink: "#0b3d2e" }
   ]
 };
 ```
 
-- **Alias:** reemplazar `restaurante.atahualpa.mp` y `restaurante.atahualpa.nx` por los alias reales del equipo.
-- **Logos disponibles:** `mp`, `nequi` y `generic`.
+- **Alias:** el único método de propina es Astropay; el valor copiado es el CVU `0000177500098549125207`.
+- **Logos disponibles:** `astropay` y `generic`.
 - **Colores de cada alias:** `tint` (fondo) e `ink` (texto).
 - **Textos del lugar:** título, subtítulo, etiquetas y pie de página están en `index.html`.
 
